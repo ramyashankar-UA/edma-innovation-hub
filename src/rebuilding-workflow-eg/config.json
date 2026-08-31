@@ -1,0 +1,35 @@
+{
+    "dbt_api_config": {
+        "account_id": "5536",
+        "job_id": "",
+        "hours_delta": 12
+    },
+    "export_lambda_config_train":{
+        "user": "service.account",
+        "sql": "SELECT",
+        "project": "",
+        "partition": ""
+    },
+    "export_lambda_config_inference":{
+        "user": "service.account",
+        "sql": "SELECT",
+        "project": "",
+        "partition": ""
+    },
+    "sagemaker_processing_config":{
+        "ContainerArguments": [
+            "--key1",
+            "value1",
+            "--key2",
+            "['value2.1', 'value2.2']"
+        ],
+        "ProcessingJobName": "",
+        "InstanceCount": 1,
+        "InstanceType": "ml.m5.xlarge"
+    },
+    "import_lambda_config":{
+        "user": "service.account",
+        "table": "DAPL_EDM_AA_PRD_DB. . ",
+        "skip_header": "True"
+    }
+}

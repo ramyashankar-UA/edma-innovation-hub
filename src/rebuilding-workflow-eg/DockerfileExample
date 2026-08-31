@@ -1,0 +1,12 @@
+# Rename to just Dockerfile when ready to deploy
+FROM python:3.9.19-slim
+
+# Copy function code
+COPY app.py utils.py .
+COPY requirements.txt  .
+
+# install dependencies
+RUN pip3 install -r requirements.txt
+
+# Set the entrypoint file to run
+ENTRYPOINT ["python3", "app.py"]
